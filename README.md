@@ -718,7 +718,7 @@ visibility.visibilityChange((isShow) => {
 // 直接获取当前页面的可见性
 visibility.isShow(); // 当前页面的可见性
 
-visibility.destory(); // 销毁 visibilityChange 监听事件
+visibility.destroy(); // 销毁 visibilityChange 监听事件
 ```
 
 ## 维护者

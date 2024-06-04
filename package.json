@@ -1,6 +1,6 @@
 {
     "name": "@dingxihu/utils",
-    "version": "0.0.15",
+    "version": "0.0.1",
     "description": "前端中常用的工具方法",
     "keywords": [
         "utils",
@@ -49,8 +49,8 @@
         "build": "npm run test && webpack -p --config webpack.config.js",
         "clean": "node script/clear-build.js"
     },
-    "repository": "https://github.com/wenzi0github/utils.git",
-    "author": "skeetershi",
+    "repository": "git@github.com:JerichoDing/utils.git",
+    "author": "dingxihu",
     "license": "MIT",
     "devDependencies": {
         "@commitlint/cli": "^11.0.0",

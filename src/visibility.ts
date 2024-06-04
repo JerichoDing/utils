@@ -19,7 +19,7 @@ class PageVisibility {
     private __hidden = "";
     private __state = "";
     private __prefixSupport = "";
-    __bindFn = () => {};
+    __bindFn = () => { };
     supportHidden = false; // 是否支持document.hidden
     supportState = false; // 是否支持document.visibilityState
 
@@ -75,13 +75,13 @@ class PageVisibility {
             }.bind(this);
 
             // 先注销上一个事件，然后再注册下一个事件
-            this.destory();
+            this.destroy();
             return document.addEventListener(this.__prefixSupport + "visibilitychange", this.__bindFn, usecapture);
         }
     }
 
     // 多次执行时，先去掉之前的事件，防止附加多个change事件
-    destory() {
+    destroy() {
         document.removeEventListener(this.__prefixSupport + "visibilitychange", this.__bindFn);
     }
 
